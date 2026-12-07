@@ -1,0 +1,8 @@
+{
+  "name": "راد اسپرت اصفهان",
+  "description": "پیش‌نمایش فروشگاه اینترنتی راد اسپرت اصفهان—فروش انواع کفش و کتونی اسپرت",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
